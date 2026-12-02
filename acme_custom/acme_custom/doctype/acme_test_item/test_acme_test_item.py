@@ -1,3 +1,5 @@
+EXTRA_TEST_RECORD_DEPENDENCIES = []
+
 import frappe
 from frappe.tests import IntegrationTestCase
 
